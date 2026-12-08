@@ -42,7 +42,7 @@ jobs:
               sushi .
 
               # 3) Build IG with the publisher shipped in the image (snapshot-support)
-              igpublisher -ig ig.ini -no-sushi
+              igpublisher -ig ig.ini -trust-template "fhir.base.template" -no-sushi
             '
 
       - name: Record branch metadata for Pages cleanup
