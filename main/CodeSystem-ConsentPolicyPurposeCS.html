@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>ConsentPolicyPurpose -  v2025.2.0</title>
+    <title>ConsentPolicyPurpose -  v2026.2.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -43,8 +43,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"5.29"}
-    h3,h4,h5,h6{--heading-prefix:"5.29"}</style>
+    <style type="text/css">h2{--heading-prefix:"6.29"}
+    h3,h4,h5,h6{--heading-prefix:"6.29"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold"></span>
             <br/>
-            <span style="display:inline-block;">2025.2.0 - ci-build
+            <span style="display:inline-block;">2026.2.0 - ci-build
 
 
             </span>
@@ -98,6 +98,9 @@
   <li>
     <a href="ValueSets.html">ValueSets</a>
   </li>
+  <li>
+    <a href="SCC.html">SCC</a>
+  </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
           </div>  <!-- /.container -->
@@ -123,7 +126,7 @@
           <div class="inner-wrapper">
 
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">IGTTPFHIRGatewayTerminologie - Local Development build (v2025.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://ths-greifswald.de/fhir/terminology/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">IG TTP-FHIR Gateway Terminologie - Local Development build (v2026.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://ths-greifswald.de/fhir/terminology/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   
 
 
@@ -176,7 +179,7 @@
       <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentPolicyPurpose<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentPolicyPurpose"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">2025.2.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentPolicyPurpose|2025.2.0"/></span>
+      <span class="copy-text">2026.2.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentPolicyPurpose|2026.2.0"/></span>
       </td>
     </tr>
 
@@ -302,107 +305,112 @@
 <tr><td style="white-space:nowrap">genetic<a name="ConsentPolicyPurposeCS-genetic"> </a></td>
 <td>genetic</td></tr>
 <tr><td style="white-space:nowrap">authority<a name="ConsentPolicyPurposeCS-authority"> </a></td>
-<td>authority</td></tr></table><p><b>Additional Language Displays</b></p>
+<td>authority</td></tr>
+<tr><td style="white-space:nowrap">purpose_undefined<a name="ConsentPolicyPurposeCS-purpose_undefined"> </a></td>
+<td>purpose_undefined</td></tr></table><p><b>Additional Language Displays</b></p>
 <table class="codes" data-fhir="generated"><tr><td><b>Code</b></td><td><b>Deutsch (Deutschland) (German (Germany), de)</b></td><td><b>English (English, en)</b></td></tr>
 <tr><td>health_state</td>
-<td>Gesundheitszustand</td>
+<td>des Gesundheitszustandes</td>
 <td>the state of health</td></tr>
 <tr><td>general_practitioner</td>
-<td>Arzt</td>
+<td>des Hausarztes</td>
 <td>from/to the general practitioner /family doctor</td></tr>
 <tr><td>physician</td>
-<td>Hausarzt</td>
+<td>des Arztes</td>
 <td>from/to the physician</td></tr>
 <tr><td>CRO</td>
-<td>CRO</td>
+<td>von/an eine Contract Research Organisation und oder eine klinische Koordinierungsstelle (KKS)</td>
 <td>from/to a clinical research organisation</td></tr>
 <tr><td>third_parties</td>
-<td>Dritte</td>
+<td>von/an/mit Dritte(n) Forschungspartner(n)</td>
 <td>from/to third parties /with third party research partner(s)</td></tr>
 <tr><td>EU_GDPR_LEVEL</td>
-<td>EU_DSGVO_NIVEAU</td>
+<td>an Länder mit EU Datenschutzniveau</td>
 <td>to countries with EU data protection level</td></tr>
 <tr><td>non_EU_GDPR_LEVEL</td>
-<td>non_EU_DSGVO_NIVEAU</td>
+<td>an Länder ohne EU Datenschutzniveau</td>
 <td>to countries without EU data protection level</td></tr>
 <tr><td>industry</td>
-<td>Industrie</td>
+<td>an Partner aus dem Bereich der Industrie</td>
 <td>to partners from the industrial sector</td></tr>
 <tr><td>health_records</td>
-<td>Krankenunterlagen</td>
+<td>durch Übertrag in/aus (elektronischen) Krankenunterlagen/Patientenakten</td>
 <td>by transfer to/from (electronic) health records</td></tr>
 <tr><td>monitoring</td>
-<td>Monitoring</td>
+<td>im Rahmen eines Monitoring</td>
 <td>as part of a monitoring</td></tr>
 <tr><td>non_profit</td>
-<td>non_profit</td>
+<td>an Partner aus Non-Profit-Organisationen</td>
 <td>to partners from non-profit organisations</td></tr>
 <tr><td>pharma</td>
-<td>pharma</td>
+<td>an eine am Sponsoring beteiligte Pharmafirma</td>
 <td>to a pharmaceutical company involved in the sponsorship</td></tr>
 <tr><td>project_specific</td>
-<td>Vorhaben_spezifisch</td>
+<td>im Rahmen des spezifischen Vorhabens/Projektes oder der spezifischen Studie</td>
 <td>for a  specific research project or study</td></tr>
 <tr><td>project_participation</td>
-<td>Vorhaben_Teilnahme</td>
+<td>über die Teilnahme der betroffenen Person am spezifischen Vorhaben/Projekt oder einer spezifischen Studie</td>
 <td>on the participation of the data subject in the specific project or a specific study</td></tr>
 <tr><td>death</td>
-<td>Tod</td>
+<td>im Falle des Todes der betroffenen Person</td>
 <td>in the event of the death of the person concerned</td></tr>
 <tr><td>timely_unrestricted</td>
-<td>uneingeschraenkt</td>
+<td>ohne zeitliche Einschränkung</td>
 <td> without timely restriction</td></tr>
 <tr><td>timely_restricted</td>
-<td>zeitlich_eingeschraenkt</td>
+<td>mit zeitlicher Einschränkung</td>
 <td>with timely restriction</td></tr>
 <tr><td>once</td>
 <td>einmalig</td>
 <td>once</td></tr>
 <tr><td>databases</td>
-<td>Datenbanken</td>
+<td>Informationen anderer Datenbanken</td>
 <td>information from other databases</td></tr>
 <tr><td>additional_collection</td>
-<td>weitere_Erhebungen</td>
+<td>Erhebung zusätzlicher [CLASS]</td>
 <td>collection of additional [CLASS]</td></tr>
 <tr><td>additional_studies</td>
-<td>weitere_Studien</td>
+<td>Informationen zu neuen Vorhaben/Projekten oder Studien</td>
 <td>information on new projects or studies</td></tr>
 <tr><td>additional_findings</td>
-<td>Zusatzbefund</td>
+<td>Mitteilung von Zusatz- oder Nebenbefunden</td>
 <td>notification of additional or incidental findings</td></tr>
 <tr><td>HI</td>
-<td>KV</td>
+<td>von/an Krankenversicherungen</td>
 <td>from/to health insurances</td></tr>
 <tr><td>PI</td>
-<td>RV</td>
+<td>von/an Rentenversicherungen</td>
 <td>from/to pension insurances</td></tr>
 <tr><td>results</td>
-<td>Ergebnisse</td>
+<td>Mitteilung von Forschungsergebnissen</td>
 <td>communication of research results</td></tr>
 <tr><td>significant</td>
-<td>Erhebliche_Bedeutung</td>
+<td>[PURPOSE] mit erheblicher Bedeutung</td>
 <td>[PURPOSE] with considerable significance</td></tr>
 <tr><td>quality_assurance</td>
-<td>qualitaetssicherung</td>
+<td>zu Zwecken der Qualitätssicherung</td>
 <td>for quality assurance purposes</td></tr>
 <tr><td>scientific</td>
-<td>wissenschaftlich</td>
+<td>im wissenschaftlichen Kontext</td>
 <td>in a scientific context</td></tr>
 <tr><td>highly_specific</td>
-<td>hochspezifisch</td>
+<td>in einer relevanten und hochspezifischen Weise</td>
 <td>in a relevant highly specific way</td></tr>
 <tr><td>legally_based_registry</td>
-<td>gesetzliches_register</td>
+<td>im Rahmen eines Registers auf gesetzlicher Grundlage</td>
 <td>within the framework of a register on a legal basis</td></tr>
 <tr><td>laboratory</td>
-<td>Labor</td>
+<td>in / aus einem Labor</td>
 <td>in a / of a laboratory</td></tr>
 <tr><td>genetic</td>
 <td>genetisch</td>
 <td>genetic</td></tr>
 <tr><td>authority</td>
-<td>behörde</td>
-<td>in / from / by an authority</td></tr></table></div>
+<td>in einer /von einer / durch eine Behörde</td>
+<td>in / from / by an authority</td></tr>
+<tr><td>purpose_undefined</td>
+<td>PURPOSE unbekannt</td>
+<td>PURPOSE undefined</td></tr></table></div>
 
   
 
@@ -429,7 +437,7 @@
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.ths-greifswald.de/">Independent Trusted Third Party of the University Medicine Greifswald</a>.  Package ths-greifswald.ttp-fhir-gw.terminology#2025.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Thu, Feb 5, 2026 13:13+0000">2026-02-05</span>
+          IG &#169; 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.ths-greifswald.de/">Independent Trusted Third Party of the University Medicine Greifswald</a>.  Package ths-greifswald.ttp-fhir-gw.terminology#2026.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Dec 8, 2026 14:24+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

@@ -1,12 +1,13 @@
-# ths-greifswald.ttp-fhir-gw.terminology#2025.2.0: null
+# ths-greifswald.ttp-fhir-gw.terminology#2026.2.0: null
 
 ## Pages
 
 * [Implementation Guide Terminology](index.md)
-* [Codesysteme](Codesysteme.md)
-* [Artifacts Summary](artifacts.md)
 * [Value Sets](ValueSets.md)
 * [Allgemein](Allgemein.md)
+* [Artifacts Summary](artifacts.md)
+* [SCC](SCC.md)
+* [Codesysteme](Codesysteme.md)
 
 ## Resources
 
@@ -54,4 +55,4 @@
 
 ### ImplementationGuides
 
-* [IGTTPFHIRGatewayTerminologie](index.md)
+* [IG TTP-FHIR Gateway Terminologie](index.md)
