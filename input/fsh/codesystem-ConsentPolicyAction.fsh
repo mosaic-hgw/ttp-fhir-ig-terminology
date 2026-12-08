@@ -149,3 +149,13 @@ Description: "Extensible description of the permissible (data processing-) actio
 * #link  ^designation[+].language = #en-UK
 * #link  ^designation[=].use = $csSct#900000000000003001
 * #link  ^designation[=].value = "linking data of the data subject to [PURPOSE]"
+* #action_undefined "action_undefined"
+* #action_undefined  ^designation[0].language = #de-DE
+* #action_undefined  ^designation[=].use = $csSct#900000000000003001
+* #action_undefined  ^designation[=].value = "ACTION unbekannt"
+* #action_undefined  ^designation[+].language = #de-DE
+* #action_undefined  ^designation[=].use = $csSct#900000000000013009
+* #action_undefined  ^designation[=].value = "action_unbekannt"
+* #action_undefined  ^designation[+].language = #en-UK
+* #action_undefined  ^designation[=].use = $csSct#900000000000003001
+* #action_undefined  ^designation[=].value = "ACTION undefined"

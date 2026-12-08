@@ -338,3 +338,13 @@ Description: "Expandable specification of the application context and/or scope o
 * #authority  ^designation[+].language = #en-UK
 * #authority  ^designation[=].use = $csSct#900000000000003001
 * #authority  ^designation[=].value = "in / from / by an authority"
+* #purpose_undefined "purpose_undefined"
+* #purpose_undefined  ^designation[0].language = #de-DE
+* #purpose_undefined  ^designation[=].use = $csSct#900000000000003001
+* #purpose_undefined  ^designation[=].value = "PURPOSE unbekannt"
+* #purpose_undefined  ^designation[+].language = #de-DE
+* #purpose_undefined  ^designation[=].use = $csSct#900000000000013009
+* #purpose_undefined  ^designation[=].value = "purpose_unbekannt"
+* #purpose_undefined  ^designation[+].language = #en-UK
+* #purpose_undefined  ^designation[=].use = $csSct#900000000000003001
+* #purpose_undefined  ^designation[=].value = "PURPOSE undefined"

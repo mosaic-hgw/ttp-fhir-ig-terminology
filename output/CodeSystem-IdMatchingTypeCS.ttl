@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,40 +7,50 @@
 
 <https://ths-greifswald.de/fhir/terminology/CodeSystem/IdMatchingTypeCS> a fhir:CodeSystem ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "IdMatchingTypeCS"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem IdMatchingTypeCS</b></p><a name=\"IdMatchingTypeCS\"> </a><a name=\"hcIdMatchingTypeCS\"> </a><p>This case-sensitive code system <code>https://ths-greifswald.de/fhir/CodeSystem/gics/IdMatchingType</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">AT_LEAST_ALL<a name=\"IdMatchingTypeCS-AT_LEAST_ALL\"> </a></td><td>at least all</td></tr><tr><td style=\"white-space:nowrap\">AT_LEAST_ONE<a name=\"IdMatchingTypeCS-AT_LEAST_ONE\"> </a></td><td>at least one</td></tr><tr><td style=\"white-space:nowrap\">EXACT<a name=\"IdMatchingTypeCS-EXACT\"> </a></td><td>exact</td></tr></table></div>"^^rdf:XMLLiteral
-  ] ; # 
-  fhir:url [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/gics/IdMatchingType"^^xsd:anyURI] ; # 
-  fhir:version [ fhir:v "2025.2.0"] ; # 
-  fhir:name [ fhir:v "IdMatchingType"] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:experimental [ fhir:v false] ; # 
-  fhir:date [ fhir:v "2025-06-12"^^xsd:date] ; # 
-  fhir:publisher [ fhir:v "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "https://www.ths-greifswald.de/" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "ID matching types used in consent management"] ; # 
-  fhir:copyright [ fhir:v "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald"] ; # 
-  fhir:caseSensitive [ fhir:v true] ; # 
-  fhir:content [ fhir:v "complete"] ; # 
-  fhir:count [ fhir:v "3"^^xsd:nonNegativeInteger] ; # 
-  fhir:concept ( [
-     fhir:code [ fhir:v "AT_LEAST_ALL" ] ;
-     fhir:display [ fhir:v "at least all" ]
-  ] [
-     fhir:code [ fhir:v "AT_LEAST_ONE" ] ;
-     fhir:display [ fhir:v "at least one" ]
-  ] [
-     fhir:code [ fhir:v "EXACT" ] ;
-     fhir:display [ fhir:v "exact" ]
-  ] ) . # 
+  fhir:Resource.id [ fhir:value "IdMatchingTypeCS"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem IdMatchingTypeCS</b></p><a name=\"IdMatchingTypeCS\"> </a><a name=\"hcIdMatchingTypeCS\"> </a><p>This case-sensitive code system <code>https://ths-greifswald.de/fhir/CodeSystem/gics/IdMatchingType</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">AT_LEAST_ALL<a name=\"IdMatchingTypeCS-AT_LEAST_ALL\"> </a></td><td>at least all</td></tr><tr><td style=\"white-space:nowrap\">AT_LEAST_ONE<a name=\"IdMatchingTypeCS-AT_LEAST_ONE\"> </a></td><td>at least one</td></tr><tr><td style=\"white-space:nowrap\">EXACT<a name=\"IdMatchingTypeCS-EXACT\"> </a></td><td>exact</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/gics/IdMatchingType"] ;
+  fhir:CodeSystem.version [ fhir:value "2026.2.0"] ;
+  fhir:CodeSystem.name [ fhir:value "IdMatchingType"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2025-06-12"^^xsd:date] ;
+  fhir:CodeSystem.publisher [ fhir:value "Independent Trusted Third Party of the University Medicine Greifswald"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Independent Trusted Third Party of the University Medicine Greifswald" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.ths-greifswald.de/" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "ID matching types used in consent management"] ;
+  fhir:CodeSystem.copyright [ fhir:value "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "3"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AT_LEAST_ALL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "at least all" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AT_LEAST_ONE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "at least one" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EXACT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "exact" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://ths-greifswald.de/fhir/terminology/CodeSystem/IdMatchingTypeCS.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

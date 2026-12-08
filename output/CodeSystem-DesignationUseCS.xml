@@ -6,14 +6,14 @@
     <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem DesignationUseCS</b></p><a name="DesignationUseCS"> </a><a name="hcDesignationUseCS"> </a><p>This case-sensitive code system <code>https://ths-greifswald.de/fhir/CodeSystem/gics/DesignationUse</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td></tr><tr><td style="white-space:nowrap">consent<a name="DesignationUseCS-consent"> </a></td></tr><tr><td style="white-space:nowrap">refusal<a name="DesignationUseCS-refusal"> </a></td></tr><tr><td style="white-space:nowrap">withdrawal<a name="DesignationUseCS-withdrawal"> </a></td></tr></table></div>
   </text>
   <url value="https://ths-greifswald.de/fhir/CodeSystem/gics/DesignationUse"/>
-  <version value="2025.2.0"/>
+  <version value="2026.2.0"/>
   <name value="DesignationUse"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2025-06-12"/>
-  <publisher value="Unabhängige Treuhandstelle der Universitätsmedizin Greifswald"/>
+  <publisher value="Independent Trusted Third Party of the University Medicine Greifswald"/>
   <contact>
-    <name value="Unabhängige Treuhandstelle der Universitätsmedizin Greifswald"/>
+    <name value="Independent Trusted Third Party of the University Medicine Greifswald"/>
     <telecom>
       <system value="url"/>
       <value value="https://www.ths-greifswald.de/"/>

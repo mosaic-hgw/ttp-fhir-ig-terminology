@@ -9,7 +9,7 @@ name: IG TTP-FHIR Gateway Terminologie
 # title: Example Title
 # description: Example Implementation Guide for getting started with SUSHI
 status: active # draft | active | retired | unknown
-version: 2025.2.0
+version: 2026.2.0
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2021+
 releaseLabel: ci-build
@@ -42,6 +42,7 @@ pages:
   Allgemein.md:
   Codesysteme.md:
   ValueSets.md:
+  SCC.md: 
   ### automatisch generierte Pages müssen hier nicht gelistet werden
 
 # The parameters property represents IG.definition.parameter. Rather
@@ -74,6 +75,8 @@ menu:
   ##### Terminologie ###########################################################
   Codesysteme: Codesysteme.html
   ValueSets: ValueSets.html
+  ### Semantic Consent Code
+  SCC: SCC.html
 
 # ╭───────────────────────────Less Common Implementation Guide Properties──────────────────────────╮
 # │  Uncomment the properties below to configure additional properties on the ImplementationGuide  │

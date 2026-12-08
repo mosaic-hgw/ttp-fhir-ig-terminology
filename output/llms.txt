@@ -1,12 +1,13 @@
-# ths-greifswald.ttp-fhir-gw.terminology#2025.2.0: null
+# ths-greifswald.ttp-fhir-gw.terminology#2026.2.0: null
 
 ## Pages
 
-* [Home](index.md)
+* [Implementation Guide Terminology](index.md)
 * [Allgemein](Allgemein.md)
-* [Value Sets](ValueSets.md)
-* [Codesysteme](Codesysteme.md)
 * [Artifacts Summary](artifacts.md)
+* [Codesysteme](Codesysteme.md)
+* [SCC](SCC.md)
+* [Value Sets](ValueSets.md)
 
 ## Resources
 

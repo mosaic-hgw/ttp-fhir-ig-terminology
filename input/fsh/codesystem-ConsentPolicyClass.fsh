@@ -155,3 +155,13 @@ Description: "Extensible description of the application perspective of a Consent
 * #PIDAT  ^designation[+].language = #en-UK
 * #PIDAT  ^designation[=].use = $csSct#900000000000003001
 * #PIDAT  ^designation[=].value = "pension insurance data"
+* #class_undefined "class_undefined"
+* #class_undefined  ^designation[0].language = #de-DE
+* #class_undefined  ^designation[=].use = $csSct#900000000000003001
+* #class_undefined  ^designation[=].value = "CLASS unbekannt"
+* #class_undefined  ^designation[+].language = #de-DE
+* #class_undefined  ^designation[=].use = $csSct#900000000000013009
+* #class_undefined  ^designation[=].value = "class_unbekannt"
+* #class_undefined  ^designation[+].language = #en-UK
+* #class_undefined  ^designation[=].use = $csSct#900000000000003001
+* #class_undefined  ^designation[=].value = "CLASS undefined"

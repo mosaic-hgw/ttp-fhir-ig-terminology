@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,96 +7,120 @@
 
 <https://ths-greifswald.de/fhir/terminology/ValueSet/IdatElementsVS> a fhir:ValueSet ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "IdatElementsVS"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet IdatElementsVS</b></p><a name=\"IdatElementsVS\"> </a><a name=\"hcIdatElementsVS\"> </a><p>This value set contains 15 concepts</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-given\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-given\">given</a></td><td>Vorname</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-family\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-family\">family</a></td><td>Nachname</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-prefix\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-prefix\">prefix</a></td><td>Namens-Präfix</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-suffix\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-suffix\">suffix</a></td><td>Namens-Suffix</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-birthdate\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-birthdate\">birthdate</a></td><td>Geburtsdatum</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-gender\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-gender\">gender</a></td><td>Geschlecht</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-address-line\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-address-line\">address-line</a></td><td>Straße, Hausnummer, Postfach</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-address-city\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-address-city\">address-city</a></td><td>Ort</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-address-postalcode\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-address-postalcode\">address-postalcode</a></td><td>Postleitzahl</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-birthplace\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-birthplace\">birthplace</a></td><td>Geburtsort</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-maidenname\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-maidenname\">maidenname</a></td><td>Geburtsname</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-degree\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-degree\">degree</a></td><td>akademischer Titel</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-language\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-language\">language</a></td><td>(Mutter-)Sprache</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-nationality\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-nationality\">nationality</a></td><td>Staatsangehörigkeit</td><td/></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-maritalstatus\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-maritalstatus\">maritalstatus</a></td><td>Familienstand</td><td/></tr></table></div>"^^rdf:XMLLiteral
-  ] ; # 
-  fhir:url [ fhir:v "https://ths-greifswald.de/fhir/ValueSet/dispatcher/IdatElements"^^xsd:anyURI] ; # 
-  fhir:version [ fhir:v "2025.2.0"] ; # 
-  fhir:name [ fhir:v "IdatElements"] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:experimental [ fhir:v false] ; # 
-  fhir:date [ fhir:v "2025-06-12"^^xsd:date] ; # 
-  fhir:publisher [ fhir:v "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "https://www.ths-greifswald.de/" ]
-     ] )
-  ] ) ; # 
-  fhir:copyright [ fhir:v "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald"] ; # 
-  fhir:compose [
-     fhir:include ( [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ]
-     ] )
-  ] ; # 
-  fhir:expansion [
-     fhir:timestamp [ fhir:v "2021-05-27T11:00:00+00:00"^^xsd:dateTime ] ;
-     fhir:total [ fhir:v 15 ] ;
-     fhir:contains ( [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "given" ] ;
-       fhir:display [ fhir:v "Vorname" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "family" ] ;
-       fhir:display [ fhir:v "Nachname" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "prefix" ] ;
-       fhir:display [ fhir:v "Namens-Präfix" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "suffix" ] ;
-       fhir:display [ fhir:v "Namens-Suffix" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "birthdate" ] ;
-       fhir:display [ fhir:v "Geburtsdatum" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "gender" ] ;
-       fhir:display [ fhir:v "Geschlecht" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "address-line" ] ;
-       fhir:display [ fhir:v "Straße, Hausnummer, Postfach" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "address-city" ] ;
-       fhir:display [ fhir:v "Ort" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "address-postalcode" ] ;
-       fhir:display [ fhir:v "Postleitzahl" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "birthplace" ] ;
-       fhir:display [ fhir:v "Geburtsort" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "maidenname" ] ;
-       fhir:display [ fhir:v "Geburtsname" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "degree" ] ;
-       fhir:display [ fhir:v "akademischer Titel" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "language" ] ;
-       fhir:display [ fhir:v "(Mutter-)Sprache" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "nationality" ] ;
-       fhir:display [ fhir:v "Staatsangehörigkeit" ]
-     ] [
-       fhir:system [ fhir:v "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "maritalstatus" ] ;
-       fhir:display [ fhir:v "Familienstand" ]
-     ] )
-  ] . # 
+  fhir:Resource.id [ fhir:value "IdatElementsVS"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet IdatElementsVS</b></p><a name=\"IdatElementsVS\"> </a><a name=\"hcIdatElementsVS\"> </a><p>This value set contains 15 concepts</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-given\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-given\">given</a></td><td>Vorname</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-family\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-family\">family</a></td><td>Nachname</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-prefix\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-prefix\">prefix</a></td><td>Namens-Präfix</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-suffix\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-suffix\">suffix</a></td><td>Namens-Suffix</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-birthdate\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-birthdate\">birthdate</a></td><td>Geburtsdatum</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-gender\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-gender\">gender</a></td><td>Geschlecht</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-address-line\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-address-line\">address-line</a></td><td>Straße, Hausnummer, Postfach</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-address-city\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-address-city\">address-city</a></td><td>Ort</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-address-postalcode\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-address-postalcode\">address-postalcode</a></td><td>Postleitzahl</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-birthplace\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-birthplace\">birthplace</a></td><td>Geburtsort</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-maidenname\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-maidenname\">maidenname</a></td><td>Geburtsname</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-degree\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-degree\">degree</a></td><td>akademischer Titel</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-language\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-language\">language</a></td><td>(Mutter-)Sprache</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-nationality\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-nationality\">nationality</a></td><td>Staatsangehörigkeit</td></tr><tr><td><a name=\"IdatElementsVS-https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements-maritalstatus\"> </a><code>https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements</code></td><td style=\"white-space:nowrap\">  <a href=\"CodeSystem-IdatElementsCS.html#IdatElementsCS-maritalstatus\">maritalstatus</a></td><td>Familienstand</td></tr></table></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://ths-greifswald.de/fhir/ValueSet/dispatcher/IdatElements"] ;
+  fhir:ValueSet.version [ fhir:value "2026.2.0"] ;
+  fhir:ValueSet.name [ fhir:value "IdatElements"] ;
+  fhir:ValueSet.status [ fhir:value "active"] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2025-06-12"^^xsd:date] ;
+  fhir:ValueSet.publisher [ fhir:value "Independent Trusted Third Party of the University Medicine Greifswald"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Independent Trusted Third Party of the University Medicine Greifswald" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.ths-greifswald.de/" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Element names for use in $requestTasks operation. "] ;
+  fhir:ValueSet.copyright [ fhir:value "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald"] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ]
+     ]
+  ] ;
+  fhir:ValueSet.expansion [
+     fhir:ValueSet.expansion.timestamp [ fhir:value "2021-05-27T11:00:00+00:00"^^xsd:dateTime ] ;
+     fhir:ValueSet.expansion.total [ fhir:value "15"^^xsd:integer ] ;
+     fhir:ValueSet.expansion.contains [
+       fhir:index 0 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "given" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Vorname" ]
+     ], [
+       fhir:index 1 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "family" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Nachname" ]
+     ], [
+       fhir:index 2 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "prefix" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Namens-Präfix" ]
+     ], [
+       fhir:index 3 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "suffix" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Namens-Suffix" ]
+     ], [
+       fhir:index 4 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "birthdate" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Geburtsdatum" ]
+     ], [
+       fhir:index 5 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "gender" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Geschlecht" ]
+     ], [
+       fhir:index 6 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "address-line" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Straße, Hausnummer, Postfach" ]
+     ], [
+       fhir:index 7 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "address-city" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Ort" ]
+     ], [
+       fhir:index 8 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "address-postalcode" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Postleitzahl" ]
+     ], [
+       fhir:index 9 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "birthplace" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Geburtsort" ]
+     ], [
+       fhir:index 10 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "maidenname" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Geburtsname" ]
+     ], [
+       fhir:index 11 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "degree" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "akademischer Titel" ]
+     ], [
+       fhir:index 12 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "language" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "(Mutter-)Sprache" ]
+     ], [
+       fhir:index 13 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "nationality" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Staatsangehörigkeit" ]
+     ], [
+       fhir:index 14 ;
+       fhir:ValueSet.expansion.contains.system [ fhir:value "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements" ] ;
+       fhir:ValueSet.expansion.contains.code [ fhir:value "maritalstatus" ] ;
+       fhir:ValueSet.expansion.contains.display [ fhir:value "Familienstand" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://ths-greifswald.de/fhir/terminology/ValueSet/IdatElementsVS.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

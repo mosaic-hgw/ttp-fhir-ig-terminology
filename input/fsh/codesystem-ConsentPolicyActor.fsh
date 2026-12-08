@@ -43,3 +43,8 @@ Description: "Expandable categorisation of consumer/requestor of a consent enfor
 * #FTTP ^designation[=].value = "Föderierte Treuhandstelle/Vertrauensstelle"
 * #FTTP ^designation[+].language = #en-UK
 * #FTTP ^designation[=].value = "Federated Trusted Third Party"
+* #actor_undefined "actor_undefined"
+* #actor_undefined ^designation[0].language = #de-DE
+* #actor_undefined ^designation[=].value = "ACTOR unbekannt"
+* #actor_undefined ^designation[+].language = #en-UK
+* #actor_undefined ^designation[=].value = "ACTOR undefined"
